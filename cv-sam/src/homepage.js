@@ -46,6 +46,19 @@ const Home = () => {
       <section className="work-section" id='Work'>
         <h3>A selection of my work.</h3>
         <div className="work-grid">
+
+          <a href="http://newwhite.nl/" target="_blank" rel="noopener noreferrer" className="work-link">
+            <div className="work-item">
+              NewWhite
+            </div>
+          </a>
+
+          <a href="https://muubii.github.io/portifolio-kaj/" target="_blank" rel="noopener noreferrer" className="work-link">
+            <div className="work-item">
+              Portifolio Kaj
+            </div>
+          </a>
+          
           <a href="https://beeldhouwerwerkeilandlelystad.nl/" target="_blank" rel="noopener noreferrer" className="work-link">
             <div className="work-item">
               Beeldhouwer Werkeiland Lelystad
@@ -57,13 +70,6 @@ const Home = () => {
             </div>
           </a>
 
-          <a href="http://newwhite.nl/" target="_blank" rel="noopener noreferrer" className="work-link">
-            <div className="work-item">
-              NewWhite
-            </div>
-          </a>
-
-          
           {/* <div className="work-item"></div>
           <div className="work-item"></div> */}
         </div>
