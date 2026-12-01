@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/V2-cv-Sam/static/css/main.cbc38f0c.css",
-    "main.js": "/V2-cv-Sam/static/js/main.4ce240de.js",
+    "main.js": "/V2-cv-Sam/static/js/main.35df6f5e.js",
     "static/js/453.fe6df91d.chunk.js": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js",
     "static/media/spherex-hero.jpg": "/V2-cv-Sam/static/media/spherex-hero.424cb228ef16c484f007.jpg",
     "static/media/spherex-targets.jpg": "/V2-cv-Sam/static/media/spherex-targets.6ee564c0c504deaf2d94.jpg",
@@ -23,11 +23,11 @@
     "static/media/beeldhouwer-detail.jpg": "/V2-cv-Sam/static/media/beeldhouwer-detail.bf241950a4ee6a8f833d.jpg",
     "index.html": "/V2-cv-Sam/index.html",
     "main.cbc38f0c.css.map": "/V2-cv-Sam/static/css/main.cbc38f0c.css.map",
-    "main.4ce240de.js.map": "/V2-cv-Sam/static/js/main.4ce240de.js.map",
+    "main.35df6f5e.js.map": "/V2-cv-Sam/static/js/main.35df6f5e.js.map",
     "453.fe6df91d.chunk.js.map": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.cbc38f0c.css",
-    "static/js/main.4ce240de.js"
+    "static/js/main.35df6f5e.js"
   ]
 }
