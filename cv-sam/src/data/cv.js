@@ -38,13 +38,12 @@ export const languages = [
   { title: 'Cantonese / Mandarin', place: 'Spoken', when: '' },
 ];
 
-// Points on the "elevation profile" (x and y in %, y = height from the bottom)
-export const waypoints = [
-  { label: '2019 · VMBO', x: 6, y: 10 },
-  { label: '2023 · MBO', x: 34, y: 36 },
-  { label: 'Domits internship', x: 62, y: 60 },
-  { label: '2025 · HBO ICT', x: 80, y: 78 },
-  { label: 'next: your team?', x: 96, y: 90 },
+// The route on the résumé. `years` = time until the next stop, so the gaps are drawn to scale.
+export const route = [
+  { year: '2019', title: 'VMBO', place: 'Porteum, Lelystad', years: 4 },
+  { year: '2023', title: 'Software Development (MBO 4)', place: 'MBO College Almere', years: 2 },
+  { year: '2025', title: 'HBO ICT', place: 'Windesheim Almere', years: 1 },
+  { year: 'Next', title: 'Internship', place: 'Your team?', years: 0 },
 ];
 
 export const contact = {
