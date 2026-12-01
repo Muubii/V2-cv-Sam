@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/V2-cv-Sam/static/css/main.cbc38f0c.css",
+    "main.css": "/V2-cv-Sam/static/css/main.7df1c814.css",
     "main.js": "/V2-cv-Sam/static/js/main.35df6f5e.js",
     "static/js/453.fe6df91d.chunk.js": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js",
     "static/media/spherex-hero.jpg": "/V2-cv-Sam/static/media/spherex-hero.424cb228ef16c484f007.jpg",
@@ -22,12 +22,12 @@
     "static/media/orgel-program.jpg": "/V2-cv-Sam/static/media/orgel-program.05a08b9320bc31074097.jpg",
     "static/media/beeldhouwer-detail.jpg": "/V2-cv-Sam/static/media/beeldhouwer-detail.bf241950a4ee6a8f833d.jpg",
     "index.html": "/V2-cv-Sam/index.html",
-    "main.cbc38f0c.css.map": "/V2-cv-Sam/static/css/main.cbc38f0c.css.map",
+    "main.7df1c814.css.map": "/V2-cv-Sam/static/css/main.7df1c814.css.map",
     "main.35df6f5e.js.map": "/V2-cv-Sam/static/js/main.35df6f5e.js.map",
     "453.fe6df91d.chunk.js.map": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.cbc38f0c.css",
+    "static/css/main.7df1c814.css",
     "static/js/main.35df6f5e.js"
   ]
 }
