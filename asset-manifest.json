@@ -1,21 +1,33 @@
 {
   "files": {
-    "main.css": "/V2-cv-Sam/static/css/main.fa1389b2.css",
-    "main.js": "/V2-cv-Sam/static/js/main.680523e6.js",
-    "static/js/453.dc22b475.chunk.js": "/V2-cv-Sam/static/js/453.dc22b475.chunk.js",
-    "static/media/Muubii.png": "/V2-cv-Sam/static/media/Muubii.1e8a6fc28d86b16e5901.png",
-    "static/media/efficient.png": "/V2-cv-Sam/static/media/efficient.b7113a3dfd55ed7dd6d5.png",
-    "static/media/vasthoudent (2).jpeg": "/V2-cv-Sam/static/media/vasthoudent (2).e12bf389d74fe56402a6.jpeg",
-    "static/media/Coding meme.jpeg": "/V2-cv-Sam/static/media/Coding meme.ec6b759ff332f37e7145.jpeg",
-    "static/media/creatief.jpeg": "/V2-cv-Sam/static/media/creatief.e82a58ff19c43caa7439.jpeg",
-    "static/media/Doorzettingsvermogen.jpeg": "/V2-cv-Sam/static/media/Doorzettingsvermogen.42ede544ddc7782c14dd.jpeg",
+    "main.css": "/V2-cv-Sam/static/css/main.7281075b.css",
+    "main.js": "/V2-cv-Sam/static/js/main.f1f914f6.js",
+    "static/js/453.fe6df91d.chunk.js": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js",
+    "static/media/spherex-hero.jpg": "/V2-cv-Sam/static/media/spherex-hero.424cb228ef16c484f007.jpg",
+    "static/media/spherex-targets.jpg": "/V2-cv-Sam/static/media/spherex-targets.6ee564c0c504deaf2d94.jpg",
+    "static/media/orgel-mobile.jpg": "/V2-cv-Sam/static/media/orgel-mobile.bc3c6dbb2296c6b53bc9.jpg",
+    "static/media/spherex-five.jpg": "/V2-cv-Sam/static/media/spherex-five.8d7738f7362abf189f6f.jpg",
+    "static/media/newwhite-hero.jpg": "/V2-cv-Sam/static/media/newwhite-hero.b5dcfffbbd9cee8dfe23.jpg",
+    "static/media/newwhite-2.jpg": "/V2-cv-Sam/static/media/newwhite-2.f078ffa1d8873ad7f180.jpg",
+    "static/media/newwhite-3.jpg": "/V2-cv-Sam/static/media/newwhite-3.9ef642078ed47924723d.jpg",
+    "static/media/lotus-blade.jpg": "/V2-cv-Sam/static/media/lotus-blade.23ae0ba2bcd97234b559.jpg",
+    "static/media/beeldhouwer-gallery.jpg": "/V2-cv-Sam/static/media/beeldhouwer-gallery.0d249b616c0ec9b9bb35.jpg",
+    "static/media/sam.jpg": "/V2-cv-Sam/static/media/sam.77b72a74837079cfb892.jpg",
+    "static/media/orgel-hero.jpg": "/V2-cv-Sam/static/media/orgel-hero.b64df4d126e25cceb096.jpg",
+    "static/media/kaj-projects.jpg": "/V2-cv-Sam/static/media/kaj-projects.67ced35bdd86e45017df.jpg",
+    "static/media/kaj-hero.jpg": "/V2-cv-Sam/static/media/kaj-hero.be2d6d38a2bb004b775e.jpg",
+    "static/media/kaj-case.jpg": "/V2-cv-Sam/static/media/kaj-case.7f730acfffbfc706cbf2.jpg",
+    "static/media/lotus-blade-2.jpg": "/V2-cv-Sam/static/media/lotus-blade-2.7d4eb55c1bc3507bfbf9.jpg",
+    "static/media/beeldhouwer-contact.jpg": "/V2-cv-Sam/static/media/beeldhouwer-contact.cc3633b17ff0d8313298.jpg",
+    "static/media/orgel-program.jpg": "/V2-cv-Sam/static/media/orgel-program.05a08b9320bc31074097.jpg",
+    "static/media/beeldhouwer-detail.jpg": "/V2-cv-Sam/static/media/beeldhouwer-detail.bf241950a4ee6a8f833d.jpg",
     "index.html": "/V2-cv-Sam/index.html",
-    "main.fa1389b2.css.map": "/V2-cv-Sam/static/css/main.fa1389b2.css.map",
-    "main.680523e6.js.map": "/V2-cv-Sam/static/js/main.680523e6.js.map",
-    "453.dc22b475.chunk.js.map": "/V2-cv-Sam/static/js/453.dc22b475.chunk.js.map"
+    "main.7281075b.css.map": "/V2-cv-Sam/static/css/main.7281075b.css.map",
+    "main.f1f914f6.js.map": "/V2-cv-Sam/static/js/main.f1f914f6.js.map",
+    "453.fe6df91d.chunk.js.map": "/V2-cv-Sam/static/js/453.fe6df91d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.fa1389b2.css",
-    "static/js/main.680523e6.js"
+    "static/css/main.7281075b.css",
+    "static/js/main.f1f914f6.js"
   ]
 }
