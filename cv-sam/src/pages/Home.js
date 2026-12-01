@@ -1,5 +1,5 @@
 import projects from '../data/projects';
-import { traits, education, work, languages, waypoints, contact } from '../data/cv';
+import { traits, education, work, languages, route, contact } from '../data/cv';
 import { Logo, Header, BottomNav, Pin } from '../components/Layout';
 import sam from '../img/v3/sam.jpg';
 
@@ -140,20 +140,19 @@ const Home = () => (
 
     {/* RESUME */}
     <section id="cv" className="section">
-      <p className="label">[ ELEVATION PROFILE ]</p>
+      <p className="label">[ ROUTE SO FAR ]</p>
       <h2 className="h2">My <em>résumé.</em></h2>
-      <div className="profile">
-        <svg viewBox="0 0 1200 220" preserveAspectRatio="none" role="img" aria-label="My path from 2019 until now">
-          <path d="M0,200 C120,195 160,180 240,170 S380,150 460,130 S600,120 680,95 S820,80 900,55 S1080,30 1200,18 L1200,220 L0,220 Z" className="profile__fill" />
-          <path d="M0,200 C120,195 160,180 240,170 S380,150 460,130 S600,120 680,95 S820,80 900,55 S1080,30 1200,18" className="profile__line" />
-          <path d="M0,206 C120,201 160,186 240,176 S380,156 460,136 S600,126 680,101 S820,86 900,61 S1080,36 1200,24" className="profile__dash" />
-        </svg>
-        {waypoints.map((w) => (
-          <div key={w.label} className="waypoint" style={{ left: `${w.x}%`, bottom: `${w.y}%` }}>
-            <span>{w.label}</span><i />
-          </div>
+      <ol className="route" aria-label="My route so far">
+        {route.map((r) => (
+          <li key={r.year} className={`route__stop ${r.years ? '' : 'route__stop--next'}`} style={{ '--grow': r.years || 1 }}>
+            <span className="route__year">{r.year}</span>
+            <span className="route__dot" aria-hidden="true" />
+            <span className="route__title">{r.title}</span>
+            <span className="route__place">{r.place}</span>
+            {r.years > 0 && <span className="route__gap">{r.years} yr{r.years > 1 ? 's' : ''}</span>}
+          </li>
         ))}
-      </div>
+      </ol>
       <div className="cv-grid">
         <CvColumn title="EDUCATION" rows={education} />
         <CvColumn title="WORK EXPERIENCE" rows={work} />
