@@ -22,8 +22,8 @@ import lotus2 from '../img/v3/lotus-blade-2.jpg';
 
 const projects = [
   {
-    slug: 'minion-yuri-spherex',
-    name: 'Minion Yuri — SPHEREx Blink',
+    slug: 'minion-yuri',
+    name: 'Minion Yuri',
     year: '2026',
     type: 'NASA Space Apps hackathon',
     role: 'Front-end lead (React)',
