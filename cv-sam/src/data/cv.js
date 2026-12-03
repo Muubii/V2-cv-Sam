@@ -20,7 +20,7 @@ export const traits = [
 ];
 
 export const education = [
-  { title: 'HBO ICT', place: 'Windesheim Almere', when: '2025 — present' },
+  { title: 'HBO ICT (year 2)', place: 'Windesheim Almere', when: '2025 — present' },
   { title: 'Software Development (MBO 4)', place: 'MBO College Almere', when: '2023 — 2025' },
   { title: 'VMBO', place: 'Porteum, Lelystad', when: '2019 — 2023' },
 ];
@@ -42,7 +42,7 @@ export const languages = [
 export const route = [
   { year: '2019', title: 'VMBO', place: 'Porteum, Lelystad', years: 4 },
   { year: '2023', title: 'Software Development (MBO 4)', place: 'MBO College Almere', years: 2 },
-  { year: '2025', title: 'HBO ICT', place: 'Windesheim Almere', years: 1 },
+  { year: '2025', title: 'HBO ICT', place: 'Windesheim Almere · now year 2', years: 2 },
   { year: 'Next', title: 'Internship', place: 'Your team?', years: 0 },
 ];
 

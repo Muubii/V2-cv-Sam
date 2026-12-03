@@ -6,8 +6,8 @@ import spherexHero from '../img/v3/spherex-hero.jpg';
 import spherexTargets from '../img/v3/spherex-targets.jpg';
 import spherexFive from '../img/v3/spherex-five.jpg';
 import newwhiteHero from '../img/v3/newwhite-hero.jpg';
-import newwhite2 from '../img/v3/newwhite-2.jpg';
-import newwhite3 from '../img/v3/newwhite-3.jpg';
+import newwhiteCollection from '../img/v3/newwhite-collection.jpg';
+import newwhiteClothes from '../img/v3/newwhite-clothes.jpg';
 import kajHero from '../img/v3/kaj-hero.jpg';
 import kajProjects from '../img/v3/kaj-projects.jpg';
 import kajCase from '../img/v3/kaj-case.jpg';
@@ -17,13 +17,14 @@ import beeldContact from '../img/v3/beeldhouwer-contact.jpg';
 import orgelHero from '../img/v3/orgel-hero.jpg';
 import orgelProgram from '../img/v3/orgel-program.jpg';
 import orgelMobile from '../img/v3/orgel-mobile.jpg';
-import lotus from '../img/v3/lotus-blade.jpg';
-import lotus2 from '../img/v3/lotus-blade-2.jpg';
+import lotusCast from '../img/v3/lotus-cast.jpg';
+import lotusMenu from '../img/v3/lotus-menu.png';
+import lotusTutorial from '../img/v3/lotus-tutorial.png';
 
 const projects = [
   {
-    slug: 'minion-yuri-spherex',
-    name: 'Minion Yuri — SPHEREx Blink',
+    slug: 'minion-yuri',
+    name: 'Minion Yuri',
     year: '2026',
     type: 'NASA Space Apps hackathon',
     role: 'Front-end lead (React)',
@@ -85,9 +86,9 @@ const projects = [
     live: 'http://newwhite.nl/',
     github: 'https://github.com/Muubii/newwhite',
     images: [
-      { src: newwhiteHero, caption: 'Homepage hero with the dusk video playing' },
-      { src: newwhite2, caption: 'The dusk video loops behind the hero' },
-      { src: newwhite3, caption: 'Swap this for a screenshot of the clothes page or cart' },
+      { src: newwhiteHero, caption: 'The homepage: a city-at-dusk video behind the brand name' },
+      { src: newwhiteCollection, caption: 'The Clothes page: “Essentials, refined.” with category filters' },
+      { src: newwhiteClothes, caption: 'The product grid: every item with its category, photo slider and price' },
     ],
     story: [
       { title: 'Overview', body: 'NewWhite is my own clothing brand concept, turned into a working webshop. I wanted it to feel like a real streetwear label: calm, a bit moody, and easy to shop on a phone.' },
@@ -216,24 +217,39 @@ const projects = [
   {
     slug: 'lotus-blade',
     name: 'Lotus Blade',
-    year: '2025',
-    type: 'Game',
+    year: '2026',
+    type: 'Game (in progress)',
     role: 'Solo developer',
     coord: 'LEVEL 01 / START',
-    tagline: 'A small pixel-art adventure made in Godot.',
-    summary: 'A small pixel-art adventure game I made in Godot, with my own tilesets, dialogue boxes and level design.',
+    tagline: 'A 2D pixel story game about two blades of the Lotus Sect, torn apart and searching for each other.',
+    summary:
+      'A 2D pixel story game I’m making in Godot. Kai and Yuna were the unbeatable pair of the Lotus Sect, until the Night of Ash tore them apart. You play as Kai, searching for her.',
     tags: ['Godot', 'GDScript', 'Pixel art'],
     live: null,
     github: 'https://github.com/Muubii/Lotus-Blade',
     pixelated: true,
     images: [
-      { src: lotus, caption: 'Background art' },
-      { src: lotus2, caption: 'Game icon' },
+      { src: lotusMenu, caption: 'The main menu: sakura ruins with falling petals' },
+      { src: lotusTutorial, caption: 'The tutorial: talking to the Old Sage, with an Omori-inspired dialogue box' },
+      { src: lotusCast, caption: 'The cast so far: Kai, Yuna, Elder Moku and a stone guardian', tall: true },
     ],
     story: [
-      { title: 'Overview', body: 'Lotus Blade is a side project to learn game development: a small pixel-art adventure built in the Godot engine.' },
-      { title: 'What I built', body: 'Levels from tilesets, a dialogue/text-box system and player movement, all in GDScript.', list: ['Tileset levels', 'Dialogue boxes', 'Player movement', 'Pixel-art UI'] },
-      { title: 'What I learned', body: 'Thinking in game loops, scenes and nodes, a different way of building than websites.' },
+      {
+        title: 'The concept',
+        body: 'High in the mountains, hidden among cherry trees, stood the Lotus Sect. Kai and Yuna were its two unbeatable blades, until the Night of Ash: the sect’s stone guardians turned against it and the two were separated. The game follows Kai as he sets out to find Yuna again.',
+      },
+      {
+        title: 'Where it’s at',
+        body: 'The game is still in progress. Right now I’m building the prologue: a tutorial in the ruins of the old sanctuary.',
+        list: [
+          'Main menu with New game, Settings and Credits',
+          'Prologue with story cards and dialogue',
+          'Moving and sword combat as Kai',
+          'Stone guardian enemies to defeat',
+          'Its own soundtrack and pixel font',
+        ],
+      },
+      { title: 'What I’m learning', body: 'Thinking in scenes, nodes and game loops, a very different way of building than websites, and keeping a long personal project going.' },
     ],
   },
 ];
