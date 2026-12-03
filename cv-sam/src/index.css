@@ -30,7 +30,7 @@ a:hover { color: var(--teal); }
 em { font-style: italic; }
 .pixelated { image-rendering: pixelated; }
 
-.page { min-height: 100vh; position: relative; }
+.page { min-height: 100vh; position: relative; isolation: isolate; }
 .page--light { background: var(--bg); color: var(--ink); }
 .page--light em { color: var(--teal); }
 .page--dark { background: var(--dark); color: var(--dark-fg); }
@@ -70,7 +70,10 @@ em { font-style: italic; }
 
 /* ---- hero ---- */
 .hero { position: relative; overflow: hidden; padding: clamp(40px, 8vw, 110px) var(--pad) 100px; margin-top: -70px; padding-top: calc(70px + clamp(40px, 8vw, 110px)); }
-.hero__topo { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; pointer-events: none; opacity: .9; animation: drift 18s ease-in-out infinite alternate; }
+.hero { overflow-x: clip; overflow-y: visible; }
+/* contour lines run past the hero and fade out softly behind the next section */
+.hero__topo { position: absolute; z-index: -1; top: -40px; left: -40px; width: calc(100% + 80px); height: calc(100% + 380px); object-fit: cover; object-position: center top; pointer-events: none; opacity: .9; animation: drift 18s ease-in-out infinite alternate;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0%, #000 60%, transparent 100%); }
 @keyframes drift { from { transform: translate(0, 0) scale(1.05); } to { transform: translate(-30px, -18px) scale(1.08); } }
 .hero__grid { position: relative; display: flex; flex-wrap: wrap; gap: 80px 48px; align-items: center; justify-content: space-between; }
 .hero__copy { flex: 999 1 520px; min-width: 0; }

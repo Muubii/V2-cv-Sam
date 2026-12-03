@@ -73,7 +73,7 @@ const Home = () => (
           <p className="label">[ FIG. 01 — SOFTWARE DEVELOPER, HBO ICT ]</p>
           <h1 className="display">From ideas<br />to <em>interfaces.</em></h1>
           <p className="lead">
-            MBO Software Development graduate (19), now studying HBO ICT at Windesheim.
+            MBO Software Development graduate (19), now in my second year of HBO ICT at Windesheim.
             Looking for an internship to apply my skills in real-world projects and grow as a developer.
           </p>
           <div className="btns">
@@ -93,7 +93,7 @@ const Home = () => (
         <span>▲ {String(projects.length).padStart(2, '0')} projects</span>
         <span>◇ 3 languages spoken</span>
         <span>⌁ 6 mo intern @ Domits</span>
-        <span>◎ HBO ICT, 2025 →</span>
+        <span>◎ HBO ICT, year 2</span>
       </div>
     </section>
 
@@ -115,11 +115,12 @@ const Home = () => (
         <h2 className="h2">About <em>me.</em></h2>
         <div className="about__text">
           <p>
-            Hi! I'm Sam, an HBO ICT student and developer from Lelystad. I build modern web apps with React,
+            Hi! I'm Sam, a second-year HBO ICT student and developer from Lelystad. I build modern web apps with React,
             and I'm interested in clean architecture and systems that scale.
           </p>
           <p className="dim">
-            At MBO I learned Java, JavaScript, PHP and MySQL. Since then I've kept growing through full-stack
+            At MBO I learned Java, JavaScript, PHP and MySQL. At HBO ICT I've learned Python, and right now I'm
+            working with C# and object-oriented programming. Outside school I keep growing through full-stack
             projects, and by running game server infrastructure, which taught me a lot about performance and
             deployment in the real world.
           </p>
